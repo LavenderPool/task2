@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Окружение и секреты
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Прочее
+.DS_Store
+.pytest_cache/
+
+# Линтеры и type checker
+.ruff_cache/
+.mypy_cache/
